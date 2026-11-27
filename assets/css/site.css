@@ -116,12 +116,12 @@
    Fonts (Google Fonts, linked in each page <head>): Bricolage Grotesque (display), DM Sans (body). */
 
 :root{
-  --rhodo:#C2378D;   /* accent */
+  --rhodo:#1E2A47;--lilac:#A889BD;   /* accent */
   --ink:#1E2123;     /* Noble Black, text */
   --paper:#F4F4F7;   /* background */
   --iridium:#3E3C3B; /* dark panels */
   --chiv:#AEB2C1;    /* Chivalrous, labels */
-  --hl:#F3CDE3;      /* Highlighter */
+  --hl:#ECE6F3;      /* Highlighter */
   --plum:#675F60;    /* Vintage Plum, small text */
   --cinema:#97878F;  /* Cinema Screen, stickers */
   --snow:#CCCDD6;    /* Dirty Snow, borders */
@@ -191,10 +191,10 @@ h1,h2,h3,p,ul{margin:0}
 .site-header{border-bottom:1px solid var(--snow)}
 .site-header .wrap{padding-top:6px;padding-bottom:6px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px}
 .brand{display:inline-flex;align-items:center}
-.brand img{display:block;height:56px;width:auto}
+.brand img{display:block;height:62px;width:auto}
 .nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:15px;font-weight:600}
 .nav a{text-decoration:none}
-.nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--rhodo);text-decoration-thickness:3px;text-underline-offset:6px}
+.nav a[aria-current="page"]{text-decoration:underline;text-decoration-color:var(--lilac);text-decoration-thickness:3px;text-underline-offset:6px}
 .nav .btn{min-height:44px;padding:12px 22px;font-size:15px;background:var(--ink);color:var(--paper)}
 .nav .btn:hover{background:var(--rhodo)}
 
@@ -280,7 +280,7 @@ h1,h2,h3,p,ul{margin:0}
 .door__links{display:flex;flex-direction:column;gap:8px}
 .door__links a,.door__links .soon{font-weight:600}
 .door__foot{margin-top:auto;padding-top:14px;font-size:15px;border-top:1px solid currentColor}
-.door--hl{background:var(--hl)}.door--hl .door__foot{border-color:var(--rhodo)}
+.door--hl{background:var(--hl)}.door--hl .door__foot{border-color:var(--lilac)}
 .door--chiv{background:var(--chiv)}.door--chiv .door__foot{border-color:var(--ink)}
 .door--dark{background:var(--iridium);color:var(--paper)}.door--dark a{color:var(--paper)}.door--dark a:hover{color:var(--hl)}.door--dark .door__foot{border-color:var(--cinema)}
 .door--white{background:var(--white)}.door--white .door__foot{border-color:var(--snow)}
@@ -345,6 +345,7 @@ h1,h2,h3,p,ul{margin:0}
 .footer__cols{display:flex;flex-wrap:wrap;gap:40px}
 .footer__brand{flex:2 1 300px;display:flex;flex-direction:column;gap:14px;font-size:15px}
 .footer__brand img{height:56px;width:auto;align-self:flex-start;margin-left:-8px}
+.footer__brand img.logo-academy,.logo-academy{height:76px;width:auto;background:var(--white);padding:8px 16px;border-radius:14px;margin-left:0}
 .footer__form{display:flex;flex-wrap:wrap;gap:8px;align-items:flex-end;max-width:400px}
 .footer__form .field{flex:1 1 200px;display:flex;flex-direction:column;gap:4px}
 .footer__form label{font-size:13px;font-weight:700;color:var(--paper)}
@@ -429,7 +430,7 @@ body{padding-bottom:64px}
 .hero-x__frame img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(1) brightness(.9);animation:hx-color 2.6s ease-out .6s forwards}
 .hero-x .rise{opacity:0;transform:translateY(14px);animation:hx-rise .8s ease-out forwards}
 .hero-x .d1{animation-delay:.2s}.hero-x .d2{animation-delay:.5s}.hero-x .d3{animation-delay:.9s}.hero-x .d4{animation-delay:1.3s}
-.hero-x .swipe{background:linear-gradient(var(--rhodo),var(--rhodo)) no-repeat 0 90%/0 .3em;animation:hx-swipe 1s ease-out 1.7s forwards}
+.hero-x .swipe{background:linear-gradient(var(--lilac),var(--lilac)) no-repeat 0 90%/0 .3em;animation:hx-swipe 1s ease-out 1.7s forwards}
 @keyframes hx-rise{to{opacity:1;transform:none}}
 @keyframes hx-swipe{to{background-size:100% .3em}}
 @keyframes hx-color{to{filter:grayscale(0) brightness(1)}}

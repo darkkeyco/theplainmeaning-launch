@@ -126,8 +126,8 @@
 
 /* Layout: paper page, iridium night bands, a workbook that fills in night by night. Single light theme by design, per the Brand Book. */
 :root{
-  --rhodo:#C2378D; --ink:#1E2123; --paper:#F4F4F7; --iridium:#3E3C3B; --chiv:#AEB2C1;
-  --hl:#F3CDE3; --plum:#675F60; --cinema:#97878F; --snow:#CCCDD6; --white:#FFFFFF;
+  --rhodo:#1E2A47;--lilac:#A889BD; --ink:#1E2123; --paper:#F4F4F7; --iridium:#3E3C3B; --chiv:#AEB2C1;
+  --hl:#ECE6F3; --plum:#675F60; --cinema:#97878F; --snow:#CCCDD6; --white:#FFFFFF;
   --warn:#B3261E; --warn-bg:#FDECEA;
   --display:"Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
   --body:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -168,7 +168,7 @@ p{margin:0}
 
 /* nav */
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
-.nav img{height:52px;width:auto}
+.nav img{height:60px;width:auto}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 .nav ul a{text-decoration:none}
 .nav ul a:hover{color:var(--rhodo)}
@@ -198,7 +198,7 @@ p{margin:0}
 .wb-row{display:grid;grid-template-columns:22px 1fr auto;gap:10px;align-items:center;padding-block:7px;border-top:1px dashed var(--snow);font-size:14px}
 .wb-row span.d{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--plum)}
 .box{width:20px;height:20px;border:2px solid var(--ink);border-radius:6px;display:grid;place-items:center}
-.box svg{width:14px;height:14px;stroke:var(--rhodo);stroke-width:3.4;fill:none;stroke-dasharray:24;stroke-dashoffset:24;animation:tick .45s ease forwards}
+.box svg{width:14px;height:14px;stroke:var(--lilac);stroke-width:3.4;fill:none;stroke-dasharray:24;stroke-dashoffset:24;animation:tick .45s ease forwards}
 @keyframes tick{to{stroke-dashoffset:0}}
 .wb-row.last{font-weight:700}
 @media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:64px}.workbook{left:12px;bottom:-34px}.photo{aspect-ratio:4/3}}
@@ -301,7 +301,7 @@ p{margin:0}
 .fit ul{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-direction:column;gap:14px}
 .fit li{display:grid;grid-template-columns:26px 1fr;gap:10px;font-size:17px}
 .fit li svg{width:22px;height:22px;margin-top:2px;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.fit .yes svg{stroke:var(--rhodo)}
+.fit .yes svg{stroke:var(--lilac)}
 .fit .no svg{stroke:var(--plum)}
 @media (max-width:760px){.fit{grid-template-columns:1fr}}
 
@@ -338,7 +338,7 @@ p{margin:0}
 .recap{background:var(--white);border:3px solid var(--ink);border-radius:30px;padding:40px;box-shadow:12px 12px 0 var(--hl);max-width:760px;margin:0 auto}
 .recap ul{list-style:none;margin:20px 0 28px;padding:0;display:flex;flex-direction:column;gap:12px}
 .recap li{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:17px;padding-bottom:12px;border-bottom:1px dashed var(--snow)}
-.recap li svg{width:20px;height:20px;margin-top:3px;stroke:var(--rhodo);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.recap li svg{width:20px;height:20px;margin-top:3px;stroke:var(--lilac);fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
 .signup{display:flex;gap:10px;flex-wrap:wrap}
 .signup label{position:absolute;left:-9999px}
 .signup input{flex:1 1 240px;min-width:0;font:inherit;padding:16px 20px;border-radius:999px;border:2px solid var(--ink);background:var(--paper);color:var(--ink)}
@@ -357,6 +357,7 @@ p{margin:0}
 footer{background:var(--ink);color:var(--snow);padding-block:56px 40px}
 footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
 footer img{height:48px;width:auto}
+footer img.logo-academy{height:76px;background:var(--white);padding:8px 16px;border-radius:14px}
 footer .legal{font-family:var(--display);font-weight:800;font-size:clamp(18px,2.4vw,26px);color:var(--white);letter-spacing:-.4px;margin-top:30px;text-transform:uppercase}
 footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 
@@ -388,7 +389,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 
 
 <header class="wrap nav">
-  <a href="../" aria-label="The Plain Meaning home"><img src="../assets/img/logo-primary.svg" alt="The Plain Meaning"></a>
+  <a href="../" aria-label="The Plain Meaning home"><img src="../assets/img/logo-plain-meaning-2026.png" alt="The Plain Meaning"></a>
   <ul>
     <li><a href="#nights">The five nights</a></li>
     <li><a href="#get">What you get</a></li>
@@ -457,7 +458,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
     <div class="rv">
       <div class="term">Business Foundations Sprint</div>
       <div class="pos">noun. Five live nights, one workbook, and a business that finally makes sense. ✨</div>
-      <img class="wb-art" width="1100" height="611" loading="lazy" src="../assets/img/sprint/sprint-workbook.png" alt="An open sprint workbook with a mountain and flag on one page, a checked-off list on the other, a binder clip, and a pink highlighter">
+      <img class="wb-art" width="1100" height="611" loading="lazy" src="../assets/img/sprint/sprint-bag.jpg" alt="An open sprint workbook with a mountain and flag on one page, a checked-off list on the other, a binder clip, and a pink highlighter">
     </div>
     <div class="stack rv">
       <p class="big">Okay, here's how it works.</p>
@@ -560,7 +561,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 
 <section class="band dark" id="about">
   <div class="wrap about">
-    <div class="pic rv" id="aboutpic"><img loading="lazy" src="../assets/img/tara.jpg" alt="Portrait of Tara Nixon"></div>
+    <div class="pic rv" id="aboutpic"><img loading="lazy" src="../assets/img/tara-headshot-lilac.jpg" alt="Portrait of Tara Nixon"></div>
     <div>
       <div class="eyebrow rv">Meet your teacher</div>
       <h2 class="rv" style="margin:12px 0 22px;color:var(--paper)">Hi, I'm Tara. 👋</h2>
@@ -635,7 +636,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 <footer>
   <div class="wrap">
     <div class="row">
-      <img src="../assets/img/logo-reversed-transparent.svg" alt="The Plain Meaning">
+      <img src="../assets/img/logo-c2c-academy.png" class="logo-academy" alt="Calling to Clarity Academy" width="900" height="260">
       <div style="font-size:15px;max-width:34ch">Tara Nixon, PO Box 154, Lugoff, SC 29078</div>
     </div>
     <div class="legal">Legal education only · No legal advice · I'm not your attorney</div>
