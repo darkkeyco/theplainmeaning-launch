@@ -168,7 +168,8 @@ p{margin:0}
 
 /* nav */
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
-.nav img{height:60px;width:auto}
+.nav img{height:70px;width:auto}
+.hero-pm{display:block;width:min(340px,80%);height:auto;margin:0 0 18px -6px}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0;font-weight:600;font-size:15px}
 .nav ul a{text-decoration:none}
 .nav ul a:hover{color:var(--rhodo)}
@@ -188,7 +189,7 @@ p{margin:0}
 @keyframes swipe{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 
 .hero-art{position:relative;min-width:0}
-.photo{border-radius:28px;overflow:hidden;border:3px solid var(--ink);aspect-ratio:4/5;max-width:100%;filter:grayscale(1) contrast(1.02);animation:warm 2.2s .4s ease forwards}
+.photo{border-radius:28px;overflow:hidden;border:3px solid var(--ink);aspect-ratio:4/5;max-width:100%}
 .photo img{width:100%;height:100%;object-fit:cover}
 @keyframes warm{to{filter:none}}
 .workbook{position:absolute;left:-44px;bottom:-30px;width:min(330px,82%);background:var(--white);border:3px solid var(--ink);border-radius:22px;padding:20px 20px 16px;box-shadow:8px 8px 0 var(--hl);transform:rotate(-2deg);animation:tilt 1s .5s cubic-bezier(.2,.8,.2,1) both}
@@ -234,6 +235,7 @@ p{margin:0}
 .perks li{align-items:center}
 .perks li img{width:34px;height:34px;object-fit:contain}
 .wb-art{width:100%;max-width:440px;margin-top:22px;transform:rotate(-2deg);filter:drop-shadow(6px 8px 0 rgba(30,33,35,.12));animation:float 6s ease-in-out infinite}
+.wb-photo{display:block;width:100%;max-width:400px;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:47% 62%;margin-top:22px;border-radius:22px;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--lilac)}
 @keyframes float{0%,100%{transform:rotate(-2deg) translateY(0)}50%{transform:rotate(-1deg) translateY(-8px)}}
 
 /* nights */
@@ -389,7 +391,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 
 
 <header class="wrap nav">
-  <a href="../" aria-label="The Plain Meaning home"><img src="../assets/img/logo-plain-meaning-2026.png" alt="The Plain Meaning"></a>
+  <a href="../" aria-label="Calling to Clarity Academy, The Plain Meaning home"><img src="../assets/img/logo-c2c-academy.png" alt="Calling to Clarity Academy" width="900" height="260"></a>
   <ul>
     <li><a href="#nights">The five nights</a></li>
     <li><a href="#get">What you get</a></li>
@@ -401,6 +403,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
+      <img class="hero-pm" src="../assets/img/logo-plain-meaning-2026.png" alt="The Plain Meaning" width="900" height="232">
       <div class="eyebrow">A five-night live sprint from The Plain Meaning</div>
       <h1><span class="w" style="animation-delay:.05s">The</span> <span class="w" style="animation-delay:.12s">legal</span> <span class="w" style="animation-delay:.19s">side</span> <span class="w" style="animation-delay:.26s">of</span> <span class="w" style="animation-delay:.33s">starting</span> <span class="w" style="animation-delay:.4s">a</span> <span class="w" style="animation-delay:.47s">business,</span> <span class="w" style="animation-delay:.54s">in</span> <span class="w swipe" style="animation-delay:.61s">plain English</span> <span class="w" style="animation-delay:.7s">(finally).</span></h1>
       <p class="lede">Five live sessions. Two weeks in December.<br>Zero pretending you know what an EIN is. 📝<br>You'll learn what to look for before you file, sign, hire, or post, and when it's time to call a lawyer.</p>
@@ -410,7 +413,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
       </div>
     </div>
     <div class="hero-art">
-      <div class="photo"><img src="../assets/img/pm-04-desk.jpg" alt="A dark wood desk by tall black windows looking out on a marsh and live oaks"></div>
+      <div class="photo"><img src="../assets/img/pm-04-desk-lilac.jpg" alt="A dark wood desk by tall black windows looking out on a marsh and live oaks"></div>
       <div class="workbook" aria-label="The sprint workbook fills in one night at a time">
         <div class="eyebrow">Your sprint workbook</div>
         <h3>Five pages, one plan</h3>
@@ -458,7 +461,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
     <div class="rv">
       <div class="term">Business Foundations Sprint</div>
       <div class="pos">noun. Five live nights, one workbook, and a business that finally makes sense. ✨</div>
-      <img class="wb-art" width="1100" height="611" loading="lazy" src="../assets/img/sprint/sprint-bag.jpg" alt="A person in a gray wool coat carrying a black leather tote with a lilac lining">
+      <img class="wb-photo" width="1536" height="1024" loading="lazy" src="../assets/img/sprint/sprint-bag.jpg" alt="A person in a gray wool coat carrying a black leather tote with a lilac lining">
     </div>
     <div class="stack rv">
       <p class="big">Okay, here's how it works.</p>
@@ -636,7 +639,7 @@ footer small{display:block;margin-top:18px;font-size:14px;color:var(--cinema)}
 <footer>
   <div class="wrap">
     <div class="row">
-      <img src="../assets/img/logo-c2c-academy.png" class="logo-academy" alt="Calling to Clarity Academy" width="900" height="260">
+      <img src="../assets/img/logo-plain-meaning-2026.png" class="logo-academy" alt="The Plain Meaning" width="900" height="232">
       <div style="font-size:15px;max-width:34ch">Tara Nixon, PO Box 154, Lugoff, SC 29078</div>
     </div>
     <div class="legal">Legal education only · No legal advice · I'm not your attorney</div>
